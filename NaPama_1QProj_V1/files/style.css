@@ -1,0 +1,238 @@
+*{
+    width: 95%;
+    margin:auto;
+
+}
+nav{
+    position: fixed;
+    top:0;
+    right:7.2%;
+    border: 2px dotted rgb(159, 86, 159);
+    background-color: grey;
+    overflow: hidden;
+    width: 85.4%;
+    margin: auto;
+    z-index: 1;
+}
+
+a:link{
+    color:rgb(98, 58, 136);
+}
+a:visited{
+    color:rgb(75, 92, 123);
+}
+a:hover{
+    background-color: aqua;
+}
+a:active{
+    color:rgb(98, 58, 136);
+}
+
+ul {
+    text-decoration: none;
+    list-style-type: none;
+    padding: 0;
+    margin: 0%;
+}
+#insides{
+    float: right;
+    text-align: center;
+    width:30%;
+    margin:auto;
+    margin: 0%;
+    padding: 2% 0%;
+}
+#ahcolor{
+    background-color: rgb(94, 114, 151);
+    overflow: hidden;
+}
+#help{
+    padding-top: 5%;
+}
+h1{
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    margin:auto;
+    color: white;
+    border-radius: 10px;
+    border: 2px dotted aqua;
+    animation-name: athing;
+    animation-duration:30s;
+    animation-iteration-count: 100;
+}
+@keyframes athing {
+    0% {background-color: rgb(0, 0, 0);}
+    50% {background-color: rgb(54, 62, 76);}
+    100% {background-color: rgb(0, 0, 0);}
+}
+.color3{
+    padding-bottom: 20%;
+}
+.color2{
+    padding-bottom: 30%;
+}
+
+#me{
+    width:200px;
+    float:left;
+    padding: 2%;
+}
+#stuff{
+    padding-left:0; 
+}
+#grrai{
+   padding:0;
+}
+#logo{
+    width:50px;
+    margin:0;
+    float: left;
+    padding:0%;
+}
+p{
+    text-align: justify;
+}
+
+.prgraph{
+    padding-right: 5%;
+    width: 50%;
+}
+
+footer{
+    position: fixed;
+    bottom:0;
+    right:7.2%;
+    border: 2px dotted rgb(159, 86, 159);
+    background-color: grey;
+    overflow: hidden;
+    width: 85.4%;
+    margin: auto;
+}
+
+.suafooter{
+	background: url('../media/supprt.png') no-repeat -54px -83px;
+	background-size: 766px 766px;
+	width: 297px;
+	height: 280px;
+    float: right;
+    position: fixed;
+    bottom:-3%;
+    right:8%;
+    
+   
+}
+.mizifooter{
+	background: url('../media/supprt.png') no-repeat -437px -81px;
+	background-size: 766px 766px;
+	width: 301px;
+	height: 281px;
+    float: right;
+    position: fixed;
+    bottom:-3%;
+    right:8%;
+
+}
+.kamimurafooter{
+    background: url('../media/supprt.png') no-repeat -49px -452px;
+	background-size: 766px 766px;
+	width: 301px;
+	height: 288px;
+    float: right;
+    position: fixed;
+    bottom:-3%;
+    right:8%;
+    transform: rotate(-20deg);
+}
+.kenfooter{
+    background: url('../media/supprt.png') no-repeat -437px -452px;
+	background-size: 766px 766px;
+	width: 291px;
+	height: 280px;
+    float: right;
+    position: fixed;
+    bottom:-3%;
+    right:8%;
+    
+}
+.kenfooter:hover{
+    transform: scaleY(-1.5);
+}
+aside{
+    float: right;
+    position:absolute;
+    top: 30%;
+    right:9.5%;
+    border: 2px dotted rgb(106, 51, 106);
+    width: 20%;
+  background-color: rgb(205, 89, 89);
+
+}
+table{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-collapse: collapse;
+    width: 50%;
+    position: relative;
+    top: 10px;
+}
+td, th {
+  border: 2px solid rgb(106, 51, 106);
+  text-align: center;
+}
+#why{
+    width: 40%;
+}
+#fire{
+    width: 400px;
+    float: left;
+    position: relative;
+    left: 5%;
+    padding-right:5%;
+    padding-bottom:5%;
+}
+#para{
+    float:right;
+    position: relative;
+    top:10%;
+    right:5%;
+    
+    width: 55%;
+    background-color: rgb(205, 89, 89);
+    border: 2px dotted rgb(106, 51, 106);
+    border-radius: 20px;
+}
+#water{
+    width: 400px;
+    float: right;
+    position: relative;
+    right: 5%;
+    padding-top: 10%;
+    padding-left:5%;
+}
+#para2{
+    float:left;
+    position: relative;
+    bottom:10%;
+    left:5%;
+    width: 55%;
+    background-color: rgb(205, 89, 89);
+    border: 2px dotted rgb(106, 51, 106);
+    border-radius: 20px;
+    padding:1%;
+}
+#ref{
+    float: left;
+}
+#smth{
+    background-color: rgb(166, 105, 166);
+    border: 2px dotted rgb(51, 73, 73);
+    width: 50%;
+    float: left;
+    border-radius: 20px;
+    padding:1%;
+}
+#blah{
+    background-color: rgb(205, 89, 89);
+    border: 2px dotted rgb(106, 51, 106);
+    border-radius: 20px;
+}
